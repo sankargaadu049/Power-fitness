@@ -189,3 +189,87 @@ body {
     }
 }
 
+
+/* =================================
+   POWER FITNESS - INNER PAGE DESIGN
+================================= */
+
+.program-section {
+    padding: 80px 7%;
+    background: #101010;
+    text-align: center;
+}
+
+.program-section > h2 {
+    font-size: 35px;
+    margin-bottom: 45px;
+}
+
+.program-section h2 span {
+    color: #ff2525;
+}
+
+.program-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.program-card {
+    background: #191919;
+    padding: 40px 25px;
+    border: 1px solid #333;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+.program-card:hover {
+    transform: translateY(-12px);
+    border-color: #ff2525;
+    box-shadow: 0 10px 30px #ff252533;
+}
+
+.program-card h3 {
+    color: #ff2525;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.program-card h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.program-card p {
+    color: #aaa;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+/* INNER PAGE HERO */
+
+.hero-content h1 span {
+    color: #ff2525;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 700px) {
+
+    .program-container {
+        grid-template-columns: 1fr;
+    }
+
+    .program-section {
+        padding: 55px 20px;
+    }
+
+    .program-section > h2 {
+        font-size: 27px;
+    }
+
+    .program-card {
+        padding: 30px 20px;
+    }
+}
+
