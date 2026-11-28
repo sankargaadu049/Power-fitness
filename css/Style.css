@@ -277,3 +277,61 @@ background-repeat: no-repeat;
     }
 }
 
+/* ANIMATED DUMBBELL */
+
+.hero-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 250px;
+}
+
+.animated-dumbbell {
+    display: flex;
+    align-items: center;
+    animation: dumbbellMove 3s ease-in-out infinite;
+    filter: drop-shadow(0 0 20px #ff2525);
+}
+
+.weight {
+    width: 35px;
+    height: 115px;
+    background: linear-gradient(
+        90deg,
+        #555,
+        #eee,
+        #777
+    );
+    border: 3px solid #222;
+    border-radius: 8px;
+}
+
+.weight.left {
+    margin-right: -3px;
+}
+
+.weight.right {
+    margin-left: -3px;
+}
+
+.bar {
+    width: 125px;
+    height: 15px;
+    background: linear-gradient(
+        #eee,
+        #777,
+        #333
+    );
+    border-radius: 5px;
+}
+
+@keyframes dumbbellMove {
+    0%, 100% {
+        transform: translateY(0) rotate(-8deg);
+    }
+
+    50% {
+        transform: translateY(-25px) rotate(8deg);
+    }
+}
+
